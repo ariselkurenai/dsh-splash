@@ -1,0 +1,24 @@
+{
+  "name": "dsh-splash",
+  "version": "0.3.3",
+  "description": "DSH Web 启动动画「张力汇聚 Tensile Convergence」：万线游走、张力收紧、绷断成带、满载就绪。Worker + OffscreenCanvas 抗主线程卡顿，原生 canvas 零依赖；序列播完进入待命态，点击/按键后才进入应用（2 分钟保险兜底），prefers-reduced-motion 自动禁用，每浏览器会话只播一次（?splash=force 强制重播）",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "splash",
+    "animation"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}
