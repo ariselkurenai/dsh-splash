@@ -1,6 +1,7 @@
 # dsh-splash
 
 DSH Web 启动动画插件。启动时显示「张力汇聚」动画，播放完成后等待点击或按任意键进入应用。
+<img width="1260" height="712" alt="image" src="https://github.com/user-attachments/assets/dc304a89-65ff-4ef7-99b6-be55aa802565" />
 
 ## 功能
 
